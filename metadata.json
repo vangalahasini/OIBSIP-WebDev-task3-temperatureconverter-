@@ -1,0 +1,6 @@
+{
+  "name": "Bramwell Audio — Field One",
+  "description": "Precision near-field reference monitors engineered in Portland for mastering rooms, creative studios, and disciplined home listening.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
